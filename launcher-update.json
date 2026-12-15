@@ -1,8 +1,8 @@
 {
-  "versionCode": 2887001,
-  "versionName": "1.0.2",
-  "url": "https://github.com/yoonesghorbani2022-lang/simorgh-launcher-releases/releases/download/launcher-v1.0.2/Simorgh-launcher-v1.0.2.apk",
-  "sha256": "4e0e963012d46282e5b7072ebb55006f8a8e6400660c8b6cfcc5a7d9f692ddbd",
-  "size": 38380508,
-  "notes": "رفع گیرکردن حرکت هنگام ایم در فریم بالا؛ بهبود شروع حرکت و تغییر جهت با جوی‌استیک. انتقال لوگوی نسخهٔ دیفالت و پک شخصی به گوشهٔ پایین چپ، جدا از پینگ. حفظ دیتا و آپدیت از داخل لانچر."
+  "versionCode": 2887004,
+  "versionName": "1.0.5",
+  "url": "https://github.com/yoonesghorbani2022-lang/simorgh-launcher-releases/releases/download/launcher-v1.0.5/Simorgh-launcher-v1.0.5.apk",
+  "sha256": "ec6baabad0200a46bddc5cd4b7a0635f89e259f2011fc66e9c0cd84024bc4d85",
+  "size": 38601692,
+  "notes": "افزودن سابقهٔ پیام و دستور به کیبورد هر سه پروفایل؛ اصلاح ذخیرهٔ اندازهٔ دکمه‌ها و بارگذاری نقشه و رادار دیفالت و کاستوم. نصب روی نسخهٔ فعلی با حفظ دیتا."
 }
